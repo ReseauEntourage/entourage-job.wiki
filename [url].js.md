@@ -27,3 +27,14 @@ _query_ : Indiqué dans un objet, il donne accès aux query de l'URL. Plus de d�
 ### Valeur de retour
 
 _{cv}_ : Retourne un objet représentant des props de la page, ici on retourne un _cv_
+
+# Contenu
+
+Il s'agit uniquement d'une structure appelant différents components pour l'affichage de la page.
+
+Liste des components appelés : 
+* Layout
+* CVBackground
+* CVFiche
+* ContactPartial
+* DiscoverPartial
