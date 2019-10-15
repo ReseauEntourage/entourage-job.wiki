@@ -18,7 +18,10 @@ Une fois "withRouter" en place, nous avons accès au `query` de l'URL, que l'on 
 
 ## `getInitialProps({ query })`
 
-Axios utilise la route **GET /api/v1/cv/:url**.
+Axios utilise la route **GET <SERVER_URL>[:]<PORT>/api/v1/cv/:url**.
+Cette méthode étant appelé côté serveur uniquement, l'URL ne peut pas compter sur le paramètre baseURL car axios est exécuté côté serveur sans s'appuyer sur le baseURL, donc impossible d'avoir ici une URL relative tant qu'une nouvelle solution n'est pas trouvé. Pour rappel, l'adresse relative faisait planter l'accès à la page depuis Heroku lors du Sprint 3.
+
+Indications sur le [lien](https://github.com/zeit/next.js/issues/5009).
 
 ### Paramètre
 
