@@ -11,5 +11,5 @@ Une fois les modifications apportés au thème, elles ne sont pas encore prises 
 
 Pour le mettre à jour, nous avons donc créé 3 commandes : 
 * `npm run uikit-install` : **Si vous n'avez pas encore de version d'UIKit dans le répertoire `/assets`**, il est nécessaire de l'installer avant de lancer les commandes suivantes.
-* `npm run uikit-compile` : Va prendre en compte le contenu du répertoire `/custom` pour générer et mettre à jour le répertoire `/static/dist`. Et voilà le thème est disponible sur le site !
+* `npm run uikit-compile` : Va prendre en compte le contenu du répertoire `/custom` pour générer et mettre à jour le répertoire `/static/dist`. Et voilà, le thème est disponible sur le site !
 * `npm run uikit-update` : UIKit évolue, parfois il est temps de le mettre à jour. Vérifiez tout de même les changements afin de vérifier si des migrations sont à prévoir ou non. (Le changelog : [Changelog - UIKit](https://getuikit.com/changelog) ; Les migrations : [Migration - UIKit](https://getuikit.com/docs/migration))
