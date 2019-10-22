@@ -1,5 +1,3 @@
-# Génération d'image de partage de CV
-
 ## Dépendances
 * [sharp](https://sharp.pixelplumbing.com/en/stable/)
 * [text-to-svg](https://www.npmjs.com/package/text-to-svg)
