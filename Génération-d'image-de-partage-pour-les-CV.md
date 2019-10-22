@@ -4,6 +4,10 @@
 
 ## Utilisation
 
+importer le ficher `shareImage.js`
+
+### Méthode
+
 ```javascript
 function generateCVPreview(name, description, ambition, imagePath, output)
 ```
