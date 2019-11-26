@@ -30,9 +30,34 @@ Voici les informations que peuvent prendre un champs Fields:
 | options | object | pour les component select, possibilitée de renseigner les options par un couple value et text | |
 | generate | object | pour les components select, possibilité de générer une suite d'options (placeholder, type, min, max) | |
 
-
 ### Validator
 Le validator provient directement du validator npm
 
-## Source
+# Utilisation
+
+Utiliser le composant FormWithValidation et lui ajouter ses props:
+
+| props | type | description |
+|-------------|--------|------------------------------------------------------------------------------------------------------------------------------------------|
+| formData | object | Le schema du formulaire |
+| onCancel | func | Action du clique de fermeture du formulaire (optionnel) |
+| onSubmit | func | Action du clique d'envoie de formulaire et lorsque les informations entrées son en accord avec la validation (envoie la valeur des champs et la possibilité d'afficher un message d'erreur) |
+
+## Exemple
+
+```jsx
+<FormWithValidation
+  formData={schemaContactUs}
+  onCancel={closeModal}
+  onSubmit={({ email, text }, reject) => {
+    // todo: faire des choses avec les valeurs des champs email et text 
+    // appeler reject si il y a une erreur pour pouvoir l'afficher à l'utilisateur
+    Api.post('/mail/contact-us', { email, text })
+      .then(nextStep)
+      .catch(() => reject("Une erreur s'est produite"))
+  }}
+/>
+```
+
+# Source
 [validator - npm](https://www.npmjs.com/package/validator)
