@@ -23,7 +23,7 @@ Voici les informations que peuvent prendre un champs Fields:
 | name | string | le nom du champs | x |
 | type | string | le type du champs | |
 | title | string | Texte du label qui s'affichera au dessus du champs | |
-| component | string | le composant react du champs (input, textarea, datepicker, select, cgu, fieldgroup) | x |
+| component | string | le composant react du champs (input, textarea, datepicker, select, cgu, fieldgroup, checkbox) | x |
 | row | number | nombre de ligne du champs | |
 | value | string | valeur par défaut du champs | |
 | placeholder | string | placeholder | |
