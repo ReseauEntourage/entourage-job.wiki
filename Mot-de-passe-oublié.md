@@ -13,7 +13,8 @@ Permettre à un utilisateur ne se rappelant pas de son mot de passe de pouvoir l
 6. Génération d'un token en utilisant la fonction déjà prête `generateJWT(user, endDate)`. Pour la variable `endDate`, elle est la date actuelle + 24h en secondes. Cette valeur est intégrée au JWT.
 7. Génération d'un `hash` et `salt` en réutilisant la fonction `encryptPassword(token)`.
 8. Stockage du `hash` et `salt` dans la table Users dans les colonnes respectivement "hashReset" et "saltReset".
-9. Génération d'un mail à destination de l'adresse mail associée à l'utilisateur, et avec un lien qui aura cette forme : `<SERVER_URL>/reset/<USER_ID>/<TOKEN>`
+9. Si une erreur d'update de la base a lieu, code retour 401, "une erreur est survenue".
+10. Génération d'un mail à destination de l'adresse mail associée à l'utilisateur, et avec un lien qui aura cette forme : `<SERVER_URL>/reset/<USER_ID>/<TOKEN>`
 
 # Tickets associés
 
