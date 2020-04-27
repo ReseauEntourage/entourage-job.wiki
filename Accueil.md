@@ -1,6 +1,8 @@
+# Wiki LinkedOut
+
 Bienvenue dans le Wiki LinkedOut
 
-# Architecture en place :
+## Architecture
 
 - _.next_ : **Next.js**
 - _api_ : Contrôleurs côté serveur (routes API) **Express.js** et **Sequelize**
